@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>res2df.vfp._vfpdefs &mdash; res2df 1.4.1b0 documentation</title>
+  <title>res2df.vfp._vfpdefs &mdash; res2df 1.4.1b1.dev1+g2c53e07a1 documentation</title>
       <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../../../_static/graphviz.css?v=4ae1632d" />
@@ -14,7 +14,7 @@
   
       <script src="../../../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../../../_static/documentation_options.js?v=9f5faf26"></script>
+      <script src="../../../../_static/documentation_options.js?v=efd7aebb"></script>
       <script src="../../../../_static/doctools.js?v=9bcbadda"></script>
       <script src="../../../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../../../_static/js/theme.js"></script>
@@ -180,27 +180,26 @@ routines for VFPPROD and VFPINJ keywords in res2df.</p>
 </pre></div>
 </div>
 <p>Access them by:</p>
-<ul class="simple">
-<li><p>attribute access:</p></li>
-</ul>
+<ul>
+<li><p>attribute access:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="o">.</span><span class="n">RED</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>value lookup:</p></li>
-</ul>
+</li>
+<li><p>value lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>name lookup:</p></li>
-</ul>
+</li>
+<li><p>name lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">[</span><span class="s1">'RED'</span><span class="p">]</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
+</li>
+</ul>
 <p>Enumerations can be iterated over, and know how many members they have:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">Color</span><span class="p">)</span>
 <span class="go">3</span>
@@ -223,6 +222,11 @@ attributes – see the documentation for details.</p>
 <dd></dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPTYPE.__signature__">
+<em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">__signature__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPTYPE.__signature__" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPTYPE.__new__">
 <span class="sig-name descname"><span class="pre">__new__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPTYPE.__new__" title="Link to this definition"></a></dt>
 <dd></dd></dl>
@@ -234,7 +238,7 @@ attributes – see the documentation for details.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPTYPE._generate_next_value_">
-<span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPTYPE._generate_next_value_" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPTYPE._generate_next_value_" title="Link to this definition"></a></dt>
 <dd><p>Generate the next value when not given.</p>
 <p>name: the name of the member
 start: the initial start value or None
@@ -303,27 +307,26 @@ last_values: the list of values assigned</p>
 </pre></div>
 </div>
 <p>Access them by:</p>
-<ul class="simple">
-<li><p>attribute access:</p></li>
-</ul>
+<ul>
+<li><p>attribute access:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="o">.</span><span class="n">RED</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>value lookup:</p></li>
-</ul>
+</li>
+<li><p>value lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>name lookup:</p></li>
-</ul>
+</li>
+<li><p>name lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">[</span><span class="s1">'RED'</span><span class="p">]</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
+</li>
+</ul>
 <p>Enumerations can be iterated over, and know how many members they have:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">Color</span><span class="p">)</span>
 <span class="go">3</span>
@@ -361,6 +364,11 @@ attributes – see the documentation for details.</p>
 <dd></dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPPROD_FLO.__signature__">
+<em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">__signature__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPPROD_FLO.__signature__" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPPROD_FLO.__new__">
 <span class="sig-name descname"><span class="pre">__new__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPPROD_FLO.__new__" title="Link to this definition"></a></dt>
 <dd></dd></dl>
@@ -372,7 +380,7 @@ attributes – see the documentation for details.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPPROD_FLO._generate_next_value_">
-<span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPPROD_FLO._generate_next_value_" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPPROD_FLO._generate_next_value_" title="Link to this definition"></a></dt>
 <dd><p>Generate the next value when not given.</p>
 <p>name: the name of the member
 start: the initial start value or None
@@ -441,27 +449,26 @@ last_values: the list of values assigned</p>
 </pre></div>
 </div>
 <p>Access them by:</p>
-<ul class="simple">
-<li><p>attribute access:</p></li>
-</ul>
+<ul>
+<li><p>attribute access:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="o">.</span><span class="n">RED</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>value lookup:</p></li>
-</ul>
+</li>
+<li><p>value lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>name lookup:</p></li>
-</ul>
+</li>
+<li><p>name lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">[</span><span class="s1">'RED'</span><span class="p">]</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
+</li>
+</ul>
 <p>Enumerations can be iterated over, and know how many members they have:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">Color</span><span class="p">)</span>
 <span class="go">3</span>
@@ -499,6 +506,11 @@ attributes – see the documentation for details.</p>
 <dd></dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPINJ_FLO.__signature__">
+<em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">__signature__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPINJ_FLO.__signature__" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPINJ_FLO.__new__">
 <span class="sig-name descname"><span class="pre">__new__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPINJ_FLO.__new__" title="Link to this definition"></a></dt>
 <dd></dd></dl>
@@ -510,7 +522,7 @@ attributes – see the documentation for details.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPINJ_FLO._generate_next_value_">
-<span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPINJ_FLO._generate_next_value_" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPINJ_FLO._generate_next_value_" title="Link to this definition"></a></dt>
 <dd><p>Generate the next value when not given.</p>
 <p>name: the name of the member
 start: the initial start value or None
@@ -579,27 +591,26 @@ last_values: the list of values assigned</p>
 </pre></div>
 </div>
 <p>Access them by:</p>
-<ul class="simple">
-<li><p>attribute access:</p></li>
-</ul>
+<ul>
+<li><p>attribute access:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="o">.</span><span class="n">RED</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>value lookup:</p></li>
-</ul>
+</li>
+<li><p>value lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>name lookup:</p></li>
-</ul>
+</li>
+<li><p>name lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">[</span><span class="s1">'RED'</span><span class="p">]</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
+</li>
+</ul>
 <p>Enumerations can be iterated over, and know how many members they have:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">Color</span><span class="p">)</span>
 <span class="go">3</span>
@@ -637,6 +648,11 @@ attributes – see the documentation for details.</p>
 <dd></dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="res2df.vfp._vfpdefs.WFR.__signature__">
+<em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">__signature__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.WFR.__signature__" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.WFR.__new__">
 <span class="sig-name descname"><span class="pre">__new__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.WFR.__new__" title="Link to this definition"></a></dt>
 <dd></dd></dl>
@@ -648,7 +664,7 @@ attributes – see the documentation for details.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.WFR._generate_next_value_">
-<span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.WFR._generate_next_value_" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.WFR._generate_next_value_" title="Link to this definition"></a></dt>
 <dd><p>Generate the next value when not given.</p>
 <p>name: the name of the member
 start: the initial start value or None
@@ -717,27 +733,26 @@ last_values: the list of values assigned</p>
 </pre></div>
 </div>
 <p>Access them by:</p>
-<ul class="simple">
-<li><p>attribute access:</p></li>
-</ul>
+<ul>
+<li><p>attribute access:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="o">.</span><span class="n">RED</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>value lookup:</p></li>
-</ul>
+</li>
+<li><p>value lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>name lookup:</p></li>
-</ul>
+</li>
+<li><p>name lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">[</span><span class="s1">'RED'</span><span class="p">]</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
+</li>
+</ul>
 <p>Enumerations can be iterated over, and know how many members they have:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">Color</span><span class="p">)</span>
 <span class="go">3</span>
@@ -770,6 +785,11 @@ attributes – see the documentation for details.</p>
 <dd></dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="res2df.vfp._vfpdefs.GFR.__signature__">
+<em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">__signature__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.GFR.__signature__" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.GFR.__new__">
 <span class="sig-name descname"><span class="pre">__new__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.GFR.__new__" title="Link to this definition"></a></dt>
 <dd></dd></dl>
@@ -781,7 +801,7 @@ attributes – see the documentation for details.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.GFR._generate_next_value_">
-<span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.GFR._generate_next_value_" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.GFR._generate_next_value_" title="Link to this definition"></a></dt>
 <dd><p>Generate the next value when not given.</p>
 <p>name: the name of the member
 start: the initial start value or None
@@ -850,27 +870,26 @@ last_values: the list of values assigned</p>
 </pre></div>
 </div>
 <p>Access them by:</p>
-<ul class="simple">
-<li><p>attribute access:</p></li>
-</ul>
+<ul>
+<li><p>attribute access:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="o">.</span><span class="n">RED</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>value lookup:</p></li>
-</ul>
+</li>
+<li><p>value lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>name lookup:</p></li>
-</ul>
+</li>
+<li><p>name lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">[</span><span class="s1">'RED'</span><span class="p">]</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
+</li>
+</ul>
 <p>Enumerations can be iterated over, and know how many members they have:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">Color</span><span class="p">)</span>
 <span class="go">3</span>
@@ -928,6 +947,11 @@ attributes – see the documentation for details.</p>
 <dd></dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="res2df.vfp._vfpdefs.ALQ.__signature__">
+<em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">__signature__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.ALQ.__signature__" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.ALQ.__new__">
 <span class="sig-name descname"><span class="pre">__new__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.ALQ.__new__" title="Link to this definition"></a></dt>
 <dd></dd></dl>
@@ -939,7 +963,7 @@ attributes – see the documentation for details.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.ALQ._generate_next_value_">
-<span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.ALQ._generate_next_value_" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.ALQ._generate_next_value_" title="Link to this definition"></a></dt>
 <dd><p>Generate the next value when not given.</p>
 <p>name: the name of the member
 start: the initial start value or None
@@ -1008,27 +1032,26 @@ last_values: the list of values assigned</p>
 </pre></div>
 </div>
 <p>Access them by:</p>
-<ul class="simple">
-<li><p>attribute access:</p></li>
-</ul>
+<ul>
+<li><p>attribute access:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="o">.</span><span class="n">RED</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>value lookup:</p></li>
-</ul>
+</li>
+<li><p>value lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>name lookup:</p></li>
-</ul>
+</li>
+<li><p>name lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">[</span><span class="s1">'RED'</span><span class="p">]</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
+</li>
+</ul>
 <p>Enumerations can be iterated over, and know how many members they have:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">Color</span><span class="p">)</span>
 <span class="go">3</span>
@@ -1066,6 +1089,11 @@ attributes – see the documentation for details.</p>
 <dd></dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="res2df.vfp._vfpdefs.UNITTYPE.__signature__">
+<em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">__signature__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.UNITTYPE.__signature__" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.UNITTYPE.__new__">
 <span class="sig-name descname"><span class="pre">__new__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.UNITTYPE.__new__" title="Link to this definition"></a></dt>
 <dd></dd></dl>
@@ -1077,7 +1105,7 @@ attributes – see the documentation for details.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.UNITTYPE._generate_next_value_">
-<span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.UNITTYPE._generate_next_value_" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.UNITTYPE._generate_next_value_" title="Link to this definition"></a></dt>
 <dd><p>Generate the next value when not given.</p>
 <p>name: the name of the member
 start: the initial start value or None
@@ -1146,27 +1174,26 @@ last_values: the list of values assigned</p>
 </pre></div>
 </div>
 <p>Access them by:</p>
-<ul class="simple">
-<li><p>attribute access:</p></li>
-</ul>
+<ul>
+<li><p>attribute access:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="o">.</span><span class="n">RED</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>value lookup:</p></li>
-</ul>
+</li>
+<li><p>value lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>name lookup:</p></li>
-</ul>
+</li>
+<li><p>name lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">[</span><span class="s1">'RED'</span><span class="p">]</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
+</li>
+</ul>
 <p>Enumerations can be iterated over, and know how many members they have:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">Color</span><span class="p">)</span>
 <span class="go">3</span>
@@ -1184,6 +1211,11 @@ attributes – see the documentation for details.</p>
 <dd></dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="res2df.vfp._vfpdefs.THPTYPE.__signature__">
+<em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">__signature__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.THPTYPE.__signature__" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.THPTYPE.__new__">
 <span class="sig-name descname"><span class="pre">__new__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.THPTYPE.__new__" title="Link to this definition"></a></dt>
 <dd></dd></dl>
@@ -1195,7 +1227,7 @@ attributes – see the documentation for details.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.THPTYPE._generate_next_value_">
-<span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.THPTYPE._generate_next_value_" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.THPTYPE._generate_next_value_" title="Link to this definition"></a></dt>
 <dd><p>Generate the next value when not given.</p>
 <p>name: the name of the member
 start: the initial start value or None
@@ -1264,27 +1296,26 @@ last_values: the list of values assigned</p>
 </pre></div>
 </div>
 <p>Access them by:</p>
-<ul class="simple">
-<li><p>attribute access:</p></li>
-</ul>
+<ul>
+<li><p>attribute access:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="o">.</span><span class="n">RED</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>value lookup:</p></li>
-</ul>
+</li>
+<li><p>value lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>name lookup:</p></li>
-</ul>
+</li>
+<li><p>name lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">[</span><span class="s1">'RED'</span><span class="p">]</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
+</li>
+</ul>
 <p>Enumerations can be iterated over, and know how many members they have:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">Color</span><span class="p">)</span>
 <span class="go">3</span>
@@ -1307,6 +1338,11 @@ attributes – see the documentation for details.</p>
 <dd></dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPPROD_TABTYPE.__signature__">
+<em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">__signature__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPPROD_TABTYPE.__signature__" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPPROD_TABTYPE.__new__">
 <span class="sig-name descname"><span class="pre">__new__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPPROD_TABTYPE.__new__" title="Link to this definition"></a></dt>
 <dd></dd></dl>
@@ -1318,7 +1354,7 @@ attributes – see the documentation for details.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPPROD_TABTYPE._generate_next_value_">
-<span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPPROD_TABTYPE._generate_next_value_" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPPROD_TABTYPE._generate_next_value_" title="Link to this definition"></a></dt>
 <dd><p>Generate the next value when not given.</p>
 <p>name: the name of the member
 start: the initial start value or None
@@ -1387,27 +1423,26 @@ last_values: the list of values assigned</p>
 </pre></div>
 </div>
 <p>Access them by:</p>
-<ul class="simple">
-<li><p>attribute access:</p></li>
-</ul>
+<ul>
+<li><p>attribute access:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="o">.</span><span class="n">RED</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>value lookup:</p></li>
-</ul>
+</li>
+<li><p>value lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
-<ul class="simple">
-<li><p>name lookup:</p></li>
-</ul>
+</li>
+<li><p>name lookup:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Color</span><span class="p">[</span><span class="s1">'RED'</span><span class="p">]</span>
 <span class="go">&lt;Color.RED: 1&gt;</span>
 </pre></div>
 </div>
+</li>
+</ul>
 <p>Enumerations can be iterated over, and know how many members they have:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">Color</span><span class="p">)</span>
 <span class="go">3</span>
@@ -1425,6 +1460,11 @@ attributes – see the documentation for details.</p>
 <dd></dd></dl>
 
 <dl class="py method">
+<dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPINJ_TABTYPE.__signature__">
+<em class="property"><span class="k"><span class="pre">classmethod</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">__signature__</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPINJ_TABTYPE.__signature__" title="Link to this definition"></a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPINJ_TABTYPE.__new__">
 <span class="sig-name descname"><span class="pre">__new__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPINJ_TABTYPE.__new__" title="Link to this definition"></a></dt>
 <dd></dd></dl>
@@ -1436,7 +1476,7 @@ attributes – see the documentation for details.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="res2df.vfp._vfpdefs.VFPINJ_TABTYPE._generate_next_value_">
-<span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPINJ_TABTYPE._generate_next_value_" title="Link to this definition"></a></dt>
+<em class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#res2df.vfp._vfpdefs.VFPINJ_TABTYPE._generate_next_value_" title="Link to this definition"></a></dt>
 <dd><p>Generate the next value when not given.</p>
 <p>name: the name of the member
 start: the initial start value or None
