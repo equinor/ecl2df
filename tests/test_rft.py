@@ -668,3 +668,18 @@ def test_rft_df_hostgrid_mixed_types(
 
     # Must convert to pyarrow without error
     pa.Table.from_pandas(rftdf)
+
+
+def test_rft2df_preserves_column_order(mocker):
+    """Columns keep the order they have after add_extras, minus the topology
+    columns that are deleted"""
+    spy = mocker.spy(rft, "add_extras")
+    rftdf = rft.df(ResdataFiles(REEK))
+    # add_extras works inplace, so the spied frames still have all columns
+    expected = list(
+        dict.fromkeys(col for frame in spy.spy_return_list for col in frame.columns)
+    )
+    # Columns added after the concatenation, like ZONE, are not in expected
+    assert [col for col in rftdf.columns if col in expected] == [
+        col for col in expected if col in rftdf.columns
+    ]
