@@ -5,7 +5,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>res2df.rft &mdash; res2df 1.4.1b1.dev1+g2c53e07a1 documentation</title>
+  <title>res2df.rft &mdash; res2df 1.4.1b1.dev2+g1ea9ec48f documentation</title>
       <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
@@ -13,7 +13,7 @@
   
       <script src="../../_static/jquery.js?v=5d32c60e"></script>
       <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="../../_static/documentation_options.js?v=efd7aebb"></script>
+      <script src="../../_static/documentation_options.js?v=ea721f66"></script>
       <script src="../../_static/doctools.js?v=9bcbadda"></script>
       <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../_static/js/theme.js"></script>
@@ -724,7 +724,9 @@
                 <span class="s2">"ICD_LONELYSEG"</span><span class="p">,</span>
             <span class="p">}</span>
         <span class="p">)</span>
-        <span class="n">con_icd_seg</span> <span class="o">=</span> <span class="n">con_icd_seg</span><span class="p">[</span><span class="nb">list</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">con_icd_seg</span><span class="o">.</span><span class="n">columns</span><span class="p">)</span> <span class="o">-</span> <span class="n">delete_cols</span><span class="p">)]</span>
+        <span class="n">con_icd_seg</span> <span class="o">=</span> <span class="n">con_icd_seg</span><span class="p">[</span>
+            <span class="p">[</span><span class="n">col</span> <span class="k">for</span> <span class="n">col</span> <span class="ow">in</span> <span class="n">con_icd_seg</span><span class="o">.</span><span class="n">columns</span> <span class="k">if</span> <span class="n">col</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">delete_cols</span><span class="p">]</span>
+        <span class="p">]</span>
 
         <span class="n">rftdata</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">con_icd_seg</span><span class="p">)</span>
 
